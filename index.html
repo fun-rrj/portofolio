@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stephane Rarija – Créateur de sites WordPress & monteur vidéo</title>
+  <meta name="description" content="Portfolio de Stephane Rarija : création de sites WordPress, montage de vidéos courtes pour TikTok et visuels pour les réseaux sociaux.">
+  <link rel="icon" href="images/logo-stephane-rarija.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="#accueil" aria-label="Stephane Rarija, accueil">
+    <img src="images/logo-stephane-rarija.jpg" alt="" width="40" height="40">
+    <span>Stephane <b>Rarija</b></span>
+  </a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span></button>
+  <nav id="menu" class="nav">
+    <a href="#accueil" class="active">Accueil</a>
+    <a href="#travaux" data-tab="web">Web</a>
+    <a href="#travaux" data-tab="video">Montage vidéo</a>
+    <a href="#travaux" data-tab="visuels">Visuels</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn-ghost header-cta" href="#contact">Me contacter</a>
+</header>
+
+<main>
+  <!-- ACCUEIL -->
+  <section id="accueil" class="hero">
+    <div class="hero-text">
+      <p class="chip">👋 Bonjour, je suis</p>
+      <h1>Stephane <span class="grad">Rarija</span></h1>
+      <p class="role">Créateur de sites WordPress <i>&amp;</i> monteur vidéo</p>
+      <p class="lead">Je construis des sites web clairs et rapides, et je monte des vidéos courtes qui retiennent l’attention sur TikTok. Un seul interlocuteur pour votre site et vos contenus.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#contact">Travaillons ensemble</a>
+        <a class="btn btn-ghost" href="#travaux">Voir mes projets</a>
+      </div>
+      <div class="follow">
+        <span>Me suivre</span>
+        <!-- TODO : remplacez les # par vos vrais liens -->
+        <a href="#" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.500 9h3v10.500h-3zM6 4a1.800 1.800 0 1 1 0 3.600A1.800 1.800 0 0 1 6 4zm3.500 5h2.900v1.400c.4-.8 1.500-1.700 3.100-1.700 3.300 0 3.900 2.100 3.900 4.900v5.900h-3v-5.200c0-1.300 0-2.800-1.700-2.800s-2 1.300-2 2.700v5.300h-3z"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.500 22v-8.200h2.800l.4-3.300h-3.200V8.400c0-.9.300-1.600 1.600-1.600h1.700V3.900c-.3 0-1.300-.1-2.500-.1-2.500 0-4.100 1.500-4.100 4.200v2.500H7.400v3.300h2.800V22z"/></svg></a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="portrait-wrap">
+        <img src="images/portrait.jpg" alt="Portrait de Stephane Rarija" width="700" height="934">
+      </div>
+      <div class="float f1"><b>WordPress</b><small>Création de sites</small></div>
+      <div class="float f2"><b>TikTok</b><small>Montage vertical</small></div>
+    </div>
+  </section>
+
+  <!-- CHIFFRES -->
+  <section class="stats" aria-label="En bref">
+    <div><b>2</b><span>métiers : web et vidéo</span></div>
+    <div><b>WP</b><span>WordPress maîtrisé</span></div>
+    <div><b>3</b><span>identités visuelles créées</span></div>
+    <div><b>9:16</b><span>vidéos verticales pour TikTok</span></div>
+  </section>
+
+  <!-- À PROPOS -->
+  <section id="apropos" class="about">
+    <h2>À propos</h2>
+    <p>Je crée des sites WordPress pour des commerces et des restaurants, et je monte des vidéos courtes pour les réseaux sociaux : recettes, gaming, contenus de marque. Je conçois aussi les visuels qui vont avec, du logo aux publications.</p>
+    <p>Ce que j’aime : un site facile à mettre à jour, une vidéo qui accroche dès la première seconde, et une identité visuelle cohérente partout.</p>
+  </section>
+
+  <!-- TRAVAUX : menu à onglets Web / Vidéo / Visuels -->
+  <section id="travaux" class="works">
+    <div class="works-head">
+      <h2>Mes compétences et réalisations</h2>
+      <div class="tabs" role="tablist" aria-label="Domaines">
+        <button role="tab" id="tab-web" aria-controls="panel-web" aria-selected="true">Création de sites</button>
+        <button role="tab" id="tab-video" aria-controls="panel-video" aria-selected="false" tabindex="-1">Montage vidéo</button>
+        <button role="tab" id="tab-visuels" aria-controls="panel-visuels" aria-selected="false" tabindex="-1">Visuels réseaux sociaux</button>
+      </div>
+    </div>
+
+    <!-- WEB -->
+    <div role="tabpanel" id="panel-web" aria-labelledby="tab-web" class="panel">
+      <div class="skills">
+        <h3>Compétences web</h3>
+        <!-- Modifiez les pourcentages via style="--v:xx%" -->
+        <ul>
+          <li><span>WordPress</span><em>90%</em><i style="--v:90%"></i></li>
+          <li><span>Mise en page responsive</span><em>85%</em><i style="--v:85%"></i></li>
+          <li><span>HTML &amp; CSS</span><em>80%</em><i style="--v:80%"></i></li>
+          <li><span>Référencement (SEO) de base</span><em>65%</em><i style="--v:65%"></i></li>
+          <li><span>JavaScript</span><em>55%</em><i style="--v:55%"></i></li>
+        </ul>
+      </div>
+      <div class="cards cards-web">
+        <article class="card">
+          <div class="scroll-shot" tabindex="0" aria-label="Aperçu défilant de la page À propos du site Spark">
+            <img src="images/spark-page-complete.jpg" alt="Page À propos complète du site fictif Spark" loading="lazy">
+          </div>
+          <div class="card-body"><h4>Spark – site de restaurant</h4><p>Site fictif WordPress. Survolez l’aperçu pour parcourir toute la page.</p><span class="tag">WordPress</span><span class="tag">Site fictif</span></div>
+        </article>
+        <article class="card">
+          <button class="zoom" data-img="images/spark-hero.jpg" data-alt="En-tête de la page À propos du site Spark"><img src="images/spark-hero.jpg" alt="En-tête du site Spark" loading="lazy"></button>
+          <div class="card-body"><h4>Spark – en-tête</h4><p>Image plein écran, menu discret et titre fort pour donner l’ambiance du lieu.</p><span class="tag">Design</span></div>
+        </article>
+        <article class="card">
+          <button class="zoom" data-img="images/spark-equipe.jpg" data-alt="Section équipe du site Spark"><img src="images/spark-equipe.jpg" alt="Section équipe du site Spark" loading="lazy"></button>
+          <div class="card-body"><h4>Spark – l’équipe</h4><p>Une présentation de l’équipe en trois portraits, lisible sur mobile comme sur ordinateur.</p><span class="tag">Mise en page</span></div>
+        </article>
+      </div>
+    </div>
+
+    <!-- VIDEO -->
+    <div role="tabpanel" id="panel-video" aria-labelledby="tab-video" class="panel" hidden>
+      <div class="skills">
+        <h3>Compétences vidéo</h3>
+        <ul>
+          <li><span>Montage vertical (TikTok)</span><em>90%</em><i style="--v:90%"></i></li>
+          <li><span>Rythme et transitions</span><em>85%</em><i style="--v:85%"></i></li>
+          <li><span>Sous-titres dynamiques</span><em>85%</em><i style="--v:85%"></i></li>
+          <li><span>Sound design et musique</span><em>75%</em><i style="--v:75%"></i></li>
+          <li><span>Étalonnage des couleurs</span><em>70%</em><i style="--v:70%"></i></li>
+        </ul>
+      </div>
+      <div class="cards cards-video">
+        <!-- Pour ajouter votre vidéo : data-src="videos/ma-video.mp4" -->
+        <article class="card video">
+          <button class="vthumb v-food" data-src="videos/croustille.mp4" data-title="Croustillant de poulet"><span class="play" aria-hidden="true"></span><strong>Croustillant de poulet</strong><small>Vidéo recette · TikTok</small></button>
+        </article>
+        <article class="card video">
+          <button class="vthumb v-gta" data-src="videos/GTA-15.mp4" data-title="Montage gaming GTA 6"><span class="play" aria-hidden="true"></span><strong>GTA 6</strong><small>Montage gaming · TikTok</small></button>
+        </article>
+        <article class="card video">
+          <button class="vthumb v-demo" data-src="videos/gimcana.mp4" data-title="Montage petit-demo"><span class="play" aria-hidden="true"></span><strong>Petit Demo</strong><small>Video demo · TikTok</small></button>
+        </article>
+        <div class="note-card">
+          <h4>Ce que je monte</h4>
+          <p>Des vidéos courtes de 15 à 60 secondes : recettes, gaming, présentation de produits. Cadrage vertical, sous-titres lisibles et son travaillé.</p>
+          <a class="btn btn-ghost" href="#contact">Demander un montage</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- VISUELS -->
+    <div role="tabpanel" id="panel-visuels" aria-labelledby="tab-visuels" class="panel" hidden>
+      <div class="skills">
+        <h3>Compétences graphiques</h3>
+        <ul>
+          <li><span>Logos et identité de marque</span><em>85%</em><i style="--v:85%"></i></li>
+          <li><span>Visuels pour les réseaux sociaux</span><em>85%</em><i style="--v:85%"></i></li>
+          <li><span>Cohérence de charte graphique</span><em>75%</em><i style="--v:75%"></i></li>
+        </ul>
+      </div>
+      <div class="cards cards-logo">
+        <article class="card"><button class="zoom logo-dark" data-img="images/logo-stephane-rarija.jpg" data-alt="Logo Stephane Rarija"><img src="images/logo-stephane-rarija.jpg" alt="Logo Stephane Rarija" loading="lazy"></button><div class="card-body"><h4>Stephane Rarija</h4><p>Ma propre identité : une boucle infinie entre code et création.</p></div></article>
+        <article class="card"><button class="zoom logo-light" data-img="images/logo-canape-diane.jpg" data-alt="Logo Canapé d’angle Diane"><img src="images/logo-canape-diane.jpg" alt="Logo Canapé d’angle Diane" loading="lazy"></button><div class="card-body"><h4>Canapé d’angle Diane</h4><p>Un monogramme en forme de canapé, dans des tons violets.</p></div></article>
+        <article class="card"><button class="zoom logo-light" data-img="images/logo-valiha.jpg" data-alt="Logo Valiha"><img src="images/logo-valiha.jpg" alt="Logo Valiha" loading="lazy"></button><div class="card-body"><h4>Valiha</h4><p>Un canapé d’angle dessiné en lignes géométriques, dégradé bordeaux.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div>
+      <h2>Un projet de site ou de vidéo ?</h2>
+      <p>Parlez-m’en, je vous réponds rapidement.</p>
+    </div>
+    <ul class="contact-list">
+      <!-- TODO : remplacez par vos vraies coordonnées -->
+      <li><small>E-mail</small><a href="mailto:contact@exemple.com">sr.studioweb@gmail.com</a></li>
+      <li><small>Téléphone/WhatsApp</small><a href="tel:+2613899814">+261 38 45 998 14</a></li>
+      <li><small>Lieu</small>Antananarivo, Madagascar</li>
+    </ul>
+    <a class="btn btn-primary" href="mailto:sr.studioweb@gmail.com">Écrire un message</a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span>© <span id="year">2026</span> Stephane Rarija. Tous droits réservés.</span>
+  <a href="#accueil" class="to-top" aria-label="Retour en haut">↑</a>
+</footer>
+
+<dialog id="lightbox" aria-label="Aperçu">
+  <button class="close" aria-label="Fermer">×</button>
+  <div class="lb-body"></div>
+</dialog>
+
+<script src="js/script.js"></script>
+</body>
+</html>
