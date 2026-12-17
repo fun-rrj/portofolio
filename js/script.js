@@ -68,7 +68,7 @@
   $$('.vthumb').forEach(b => b.addEventListener('click', () => {
     const src = b.dataset.src;
     if (src) {
-      open(el('video', { src, controls: true, autoplay: true, playsInline: true, muted:true }));
+      open(el('video', { src, controls: true, autoplay: true, playsInline: true }));
     } else {
       open(el('p', { textContent: `La vidéo « ${b.dataset.title} » sera ajoutée ici. Dans index.html, renseignez l’attribut data-src avec le chemin de votre fichier .mp4.` }));
     }
